@@ -59,7 +59,7 @@ const Hero = () => {
             </a>
 
             <a
-              href="/resume.pdf"
+  href="https://drive.google.com/uc?export=download&id=1tAFgi0ndmaIszaKWM919FEoHg91No8Vo"
               className="border border-slate-600 hover:border-blue-500 hover:text-blue-400 transition text-slate-300 px-6 py-3 rounded-lg text-center font-medium"
             >
               Resume

@@ -227,7 +227,8 @@ I develop, deploy, and manage modern web and mobile applications, from backend A
   View projects
 </a>
             <a
-              href="/resume.pdf"
+                href="https://drive.google.com/uc?export=download&id=1tAFgi0ndmaIszaKWM919FEoHg91No8Vo"
+
               download
               className="rounded-full border border-line px-6 py-3 font-medium text-ink transition-colors hover:border-brand hover:text-brand"
             >

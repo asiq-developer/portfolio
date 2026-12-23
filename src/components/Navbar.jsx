@@ -101,13 +101,12 @@ const Navbar = () => {
             ))}
           </ul>
 
-          <a
-            href="/resume.pdf"
-            download
-            className={`hidden rounded-full border border-sky-400 px-4 py-2 text-sm font-medium text-sky-300 hover:bg-sky-400 hover:text-slate-900 lg:block ${focusRing}`}
-          >
-            Resume ↓
-          </a>
+         <a
+  href="https://drive.google.com/uc?export=download&id=1tAFgi0ndmaIszaKWM919FEoHg91No8Vo"
+  className={`hidden rounded-full border border-sky-400 px-4 py-2 text-sm font-medium text-sky-300 hover:bg-sky-400 hover:text-slate-900 lg:block ${focusRing}`}
+>
+  Resume ↓
+</a>
 
           <div className="md:hidden">
             <button
