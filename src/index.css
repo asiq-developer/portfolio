@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+html,
+body {
+  overscroll-behavior: none;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+:root{
+  /* Background */
+  --bg-primary: #0F172A;
+  --bg-secondary: #1E293B;
+
+  /* Cards */
+  --card: #1E293B;
+
+  /* Brand */
+  --primary: #3B82F6;
+  --primary-hover: #2563EB;
+
+  /* Accent */
+  --secondary: #06B6D4;
+
+  /* Text */
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+
+  /* Border */
+  --border: #334155;
+
+  /* Success */
+  --success: #22C55E;
+
+  /* Danger */
+  --danger: #EF4444;
+}
+
+/* body{
+  background: var(--bg-primary);
+  color: var(--text-primary);
+} */
+
+@theme {
+  --color-page: #0f172a;
+  --color-card: #1e293b;
+  --color-ink: #f8fafc;
+  --color-muted: #94a3b8;
+  --color-line: #334155;
+  --color-brand: #3b82f6;
+  --color-accent: #c4068b;
+}
+
+
+@theme {
+  --animate-letter-in: letter-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes letter-in {
+    from {
+      opacity: 0;
+      transform: translateX(1.2em);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+}
